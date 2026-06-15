@@ -14,3 +14,7 @@ env/
 
 # macOS
 .DS_Store
+
+# FitFindr — per-user style profile (stretch); not part of the shared dataset
+data/user_profile.json
+.pytest_cache/
