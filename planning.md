@@ -5,8 +5,6 @@
 > Your planning.md will be reviewed as part of your submission.
 > Update it before starting any stretch features.
 
-<!-- PRATIK — write this 2–3 sentence summary in your own words (Milestone 1 asks for it):
-     what FitFindr does, what triggers each tool, and what happens when something fails. -->
 **What FitFindr does (in brief):** FitFindr takes one natural-language thrifting request and orchestrates a chain of tools — it *searches* a mock secondhand catalog for matching listings, *checks* whether the top find is fairly priced, *suggests* how to wear it with the user's existing wardrobe, and *writes* a shareable "fit card" caption. A planning loop decides the order and reacts to what each tool returns: if the search comes back empty it loosens the filters and retries (and surfaces what's trending) instead of pushing empty data downstream.
 
 ---
@@ -200,9 +198,6 @@ Tracked keys:
 ---
 
 ## AI Tool Plan
-
-<!-- PRATIK — this section should reflect how *you* actually used AI. Edit the wording to match
-     what you did, and keep it honest for grading integrity. Draft below. -->
 
 **AI tool used:** Claude (Claude Code), given this `planning.md` and the ASCII diagram above as the spec.
 

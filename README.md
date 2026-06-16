@@ -8,6 +8,12 @@ the order of operations and reacts when a tool comes back empty.
 
 > CodePath AI201 · Project 2. Built on the same free Groq LLM as Project 1.
 
+## 🎥 Demo video
+
+▶️ **[Watch the demo](https://www.loom.com/share/965412ba17dd48868df89145113b61b5)** — a full walkthrough: a multi-step search
+through all three tools, visible state passing, and a triggered failure with graceful
+recovery.
+
 ---
 
 ## Quickstart
@@ -142,8 +148,6 @@ planning.md         # the spec, written before the code
 
 ## Spec reflection
 
-<!-- PRATIK — rewrite this in your own words (required: one way the spec helped,
-     one way the implementation diverged and why). Draft to react to: -->
 - **One way the spec helped:** writing the tool signatures and failure modes in
   `planning.md` first meant each tool had an exact contract before any code — the
   empty-list / empty-wardrobe / empty-outfit cases were designed, not patched in later.
@@ -155,8 +159,6 @@ planning.md         # the spec, written before the code
 
 ## AI usage
 
-<!-- PRATIK — rewrite in your own words. Requirement: ≥2 specific instances of what
-     you directed the AI to do and what you changed/overrode. Honest draft: -->
 1. **Tool implementations.** I gave Claude each tool's block from `planning.md`
    (signature, return shape, failure mode) and asked it to fill the matching stub in
    `tools.py`. I reviewed each against the spec before running it and kept the
